@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RK Global Sourcing | Worldwide Import and Export Sourcing</title>
+<meta name="format-detection" content="telephone=no, email=no">
+<meta name="description" content="RK Global Sourcing finds suppliers worldwide, negotiates on your behalf and manages shipments door to door. Construction materials, furniture hardware, abrasives, taps, filters and more.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="pt-BR" href="pt.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#233F4A; --navy-deep:#182E37; --navy-soft:#334D57;
+  --gold:#CCAB6F; --gold-deep:#86672F; --gold-tint:#F4EDE0;
+  --ink:#1E2B31; --muted:#56656B; --line:#DDE3E5; --paper:#FAF8F4; --white:#fff;
+  --serif:"Newsreader",Georgia,serif; --sans:"Poppins",system-ui,sans-serif;
+  --r:6px; --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;color:var(--navy)}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--gold-deep);margin-bottom:14px;display:block}
+.lead{font-size:18px;color:var(--muted);max-width:640px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:15px 26px;border-radius:var(--r);border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-gold{background:var(--gold);color:var(--navy-deep)}
+.btn-gold:hover{background:#D9BC86}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{border-color:var(--gold);color:var(--gold)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-deep)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* header */
+.top{background:var(--navy-deep);color:#C9D3D6;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.top a{text-decoration:none}.top a:hover{color:var(--gold)}
+.top span{margin-right:22px}
+.tb-right{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lang{display:inline-flex;border:1px solid rgba(204,171,111,.6);border-radius:99px;overflow:hidden;margin-right:14px}
+.lang a{padding:3px 11px;font-size:12px;font-weight:600;letter-spacing:.08em;color:#C9D3D6}
+.lang a[aria-current]{background:var(--gold);color:var(--navy-deep)}
+.lang a:not([aria-current]):hover{color:var(--gold)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:50px;width:auto}
+.wordmark{font-family:var(--serif);font-size:28px;font-weight:500;color:var(--navy);letter-spacing:.01em;line-height:1}
+.wordmark em{color:var(--gold-deep)}
+footer .brand img{height:56px;margin:0}
+footer .wordmark{color:#fff;font-size:30px}
+footer .wordmark em{color:var(--gold)}
+footer .brand{margin-bottom:16px}
+.nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+.nav ul a{text-decoration:none;font-size:14px;font-weight:500;color:var(--navy)}
+.nav ul a:hover{color:var(--gold-deep)}
+.nav .btn{padding:11px 18px;font-size:12px}
+.nav ul a.btn{color:#fff}.nav ul a.btn:hover{color:#fff}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px 0}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:110px 0 120px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 85% 20%,rgba(204,171,111,.16),transparent 45%),
+  repeating-linear-gradient(120deg,rgba(255,255,255,.035) 0 1px,transparent 1px 42px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(40px,5vw,58px);margin-bottom:24px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:18px;color:#D3DCDF;max-width:560px;margin-bottom:36px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(204,171,111,.35);border-radius:10px;padding:34px}
+.hero-card h3{color:var(--gold);font-size:15px;font-family:var(--sans);font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
+.route{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.route:last-child{border-bottom:0}
+.route b{font-weight:500;color:#fff}
+.route .arrow{color:var(--gold);flex:none}
+.route small{display:block;color:#AEBEC3;font-size:13px}
+
+/* stats */
+.stats{background:var(--gold-tint);padding:44px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.stat strong{display:block;font-family:var(--serif);font-size:40px;font-weight:500;color:var(--navy);line-height:1}
+.stat span{font-size:14px;color:var(--muted)}
+
+/* services */
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
+.grid3{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grid3 .svc{padding:28px 24px}
+.svc{border:1px solid var(--line);border-radius:10px;padding:32px 28px;background:#fff;transition:border-color .2s,transform .2s}
+.svc:hover{border-color:var(--gold);transform:translateY(-3px)}
+.svc .ic{width:48px;height:48px;border-radius:50%;background:var(--navy);display:grid;place-items:center;margin-bottom:22px}
+.svc .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.svc h3{margin-bottom:10px}
+.svc p{color:var(--muted);font-size:15px}
+.center-cta{text-align:center;margin-top:52px}
+
+/* routes */
+.routes{background:var(--paper)}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.lane{background:#fff;border-radius:10px;padding:36px;border-top:4px solid var(--gold)}
+.lane.br{border-top-color:var(--navy)}
+.lane h3{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.lane .to{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);font-weight:600;margin-bottom:22px;display:block}
+.origin{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.origin .code{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;font-weight:600;font-size:13px;color:var(--navy)}
+.origin b{display:block;font-weight:600;color:var(--navy);font-size:15px}
+.origin span{font-size:14px;color:var(--muted)}
+
+.extras{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.ex{background:#fff;border-radius:10px;padding:26px 24px;border-left:0;border-top:1px solid var(--line);box-shadow:inset 0 3px 0 var(--gold)}
+.ex b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;color:var(--navy);margin-bottom:6px}
+.ex span{font-size:14px;color:var(--muted)}
+@media (max-width:960px){.extras{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.extras{grid-template-columns:1fr}}
+/* products */
+.prod-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.cat{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.cat .img{height:230px;overflow:hidden;background:var(--navy)}
+.cat .img img{width:100%;height:100%;object-fit:cover}
+.art{width:100%;height:100%;background:repeating-linear-gradient(120deg,rgba(255,255,255,.04) 0 1px,transparent 1px 34px),var(--navy);display:grid;place-items:center}
+.art svg{width:86%;height:auto;max-height:200px}
+.art .ln{fill:none;stroke:var(--gold);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cat .body{padding:30px 30px 34px}
+.cat h3{margin-bottom:6px}
+.cat .sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+.cat.wide{grid-column:1/-1;flex-direction:row}
+.cat.wide .img{height:auto;flex:0 0 26%;min-height:220px}
+.cat.wide .art svg{width:84%;max-height:none;padding:16px 0}
+.art text{fill:var(--gold);font:500 15px "Poppins",system-ui,sans-serif;letter-spacing:.02em}
+.cat .body h3{font-size:22px}
+.cat.wide .body{flex:1}
+.fgroups{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+.fg{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold-deep);margin-bottom:8px}
+@media (max-width:960px){.cat.wide{flex-direction:column}.cat.wide .img{height:auto;min-height:0;flex:none}.cat.wide .art svg{width:56%}.fgroups{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.chips li{font-size:14px;padding:7px 14px;border-radius:99px;background:var(--gold-tint);color:var(--navy);font-weight:500}
+.other{margin-top:28px;background:var(--navy);color:#fff;border-radius:10px;padding:34px 36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.other h3{color:#fff;font-size:26px}
+.other p{color:#C9D3D6;font-size:15px}
+
+/* process */
+.process{background:var(--navy-deep);color:#fff}
+.process h2{color:#fff}
+.process .lead{color:#B9C6CA}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{border-top:1px solid rgba(204,171,111,.5);padding-top:24px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:34px;color:var(--gold);display:block;margin-bottom:10px}
+.step h3{color:#fff;font-size:20px;margin-bottom:8px}
+.step p{color:#B9C6CA;font-size:15px}
+
+/* about */
+.about-intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-bottom:64px}
+.about-intro p{color:var(--muted);margin-bottom:16px}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.value{background:var(--paper);border-radius:10px;padding:22px}
+.value b{display:block;color:var(--navy);font-family:var(--serif);font-size:20px;font-weight:500;margin-bottom:4px}
+.value span{font-size:14px;color:var(--muted)}
+.mv{margin-bottom:80px}
+.mv h2{margin-bottom:36px}
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.mv-card{border:1.5px solid var(--gold);border-radius:28px;padding:44px 48px}
+.mv-card h3{font-size:30px;margin-bottom:12px}
+.mv-card p{color:var(--ink);font-size:17px}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.val{background:var(--navy);border-radius:28px;padding:34px 36px}
+.val b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;color:var(--gold);margin-bottom:8px}
+.val p{color:#D3DCDF;font-size:15px}
+@media (max-width:960px){.mv-grid,.vals{grid-template-columns:1fr}.mv-card{padding:32px}}
+.team-intro{max-width:760px;margin-bottom:40px}
+.team-intro h2{margin-bottom:18px}
+.team-intro p{color:var(--muted);margin-bottom:14px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.person{border:1px solid var(--line);border-radius:10px;padding:36px}
+.person .who{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.avatar{flex:none;width:74px;height:74px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--serif);font-size:28px;display:grid;place-items:center}
+.avatar.photo{object-fit:cover;border:2px solid var(--gold)}
+.person h3{font-size:26px}
+.person .role{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);font-weight:600}
+.person p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.person ul{list-style:none;border-top:1px solid var(--line);padding-top:16px;margin-top:6px}
+.person li{font-size:14px;padding:5px 0 5px 22px;position:relative;color:var(--ink)}
+.person li::before{content:"";position:absolute;left:0;top:13px;width:10px;height:1.5px;background:var(--gold)}
+.person a.li{display:inline-block;margin-top:16px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1.5px solid var(--gold)}
+
+/* contact */
+.contact{background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.office{padding:22px 0;border-bottom:1px solid var(--line)}
+.office b{display:block;color:var(--navy);font-size:15px;margin-bottom:4px}
+.office span,.office a{font-size:15px;color:var(--muted);text-decoration:none}
+.office a:hover{color:var(--gold-deep)}
+form{background:#fff;border-radius:10px;padding:38px;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1px solid #C7D0D3;border-radius:var(--r);margin-bottom:18px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(204,171,111,.25)}
+textarea{min-height:130px;resize:vertical}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* footer */
+footer{background:var(--navy-deep);color:#B9C6CA;padding:60px 0 28px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+footer img{height:84px;width:auto;margin-bottom:16px}
+footer h4{color:var(--gold);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+footer ul{list-style:none}footer li{padding:4px 0}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+footer .base{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px}
+
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1F8E4E;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wa svg{width:28px;height:28px;fill:#fff}
+
+@media (max-width:960px){
+  .hero .wrap,.about-intro,.contact .wrap,.prod-wrap,.map,.team{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .steps,.stats .wrap{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:1fr}
+  .nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 24px;gap:18px;border-bottom:1px solid var(--line);align-items:flex-start}
+  .nav ul.open{display:flex}
+  .burger{display:block}
+}
+@media (max-width:600px){
+  section{padding:72px 0}
+  .grid3,.steps,.values,.row{grid-template-columns:1fr}
+  .top .wrap{justify-content:center}.top .hide-sm{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="hide-sm"><span>Worldwide sourcing &nbsp;·&nbsp; Offices in Australia, Brazil and China</span></div>
+    <div class="tb-right"><span class="lang" aria-label="Language"><a href="index.html" hreflang="en" aria-current="page">EN</a><a href="pt.html" hreflang="pt-BR">PT</a></span> <span class="ct hide-sm" data-k="email" data-nosnippet></span> &nbsp;&nbsp; <span class="ct" data-k="au" data-nosnippet></span></div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#" class="brand" aria-label="RK Global Sourcing, home"><img src="assets/mark.png" alt=""><span class="wordmark">RK <em>Global Sourcing</em></span></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" onclick="var u=document.getElementById('menu');u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))"><span></span><span></span><span></span></button>
+    <ul id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#routes">Worldwide</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn btn-navy" href="#contact">Request a quote</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--gold)">Worldwide sourcing, import and export</span>
+      <h1>Your sourcing team on the ground, <em>wherever your goods are made.</em></h1>
+      <p>We find and develop suppliers for you, then follow each order from the factory until it reaches your warehouse.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#contact">Request a quote</a>
+        <a class="btn btn-line" href="#products">See what we trade</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Worldwide reach">
+      <h3>Worldwide</h3>
+      <div class="route"><svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><div><b>Import and export, any route</b><small>We source from and deliver to any country</small></div></div>
+      <div class="route"><svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><div><b>Door-to-door management</b><small>Supplier, freight, documents and customs in one place</small></div></div>
+      <div class="route"><svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><div><b>Offices in Australia, Brazil and China</b><small>Local staff who visit suppliers and check production</small></div></div>
+    </aside>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><strong>15+</strong><span>years in multinational trade and logistics</span></div>
+    <div class="stat"><strong>Worldwide</strong><span>sourcing and delivery, any route</span></div>
+    <div class="stat"><strong>3</strong><span>offices: Australia, Brazil and China</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow">What we do</span><h2>Our services</h2></div>
+      <p class="lead">Whether you need a one-off container or a regular supply line, we run the process from supplier search through to delivery.</p>
+    </div>
+    <div class="grid3">
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><h3>Market research and supplier search</h3><p>We research overseas markets, shortlist manufacturers and check their capacity before you commit to an order.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4zM9 7V5h6v2"/></svg></div><h3>Import and export sourcing</h3><p>We negotiate price, quality and terms with suppliers worldwide, then buy and ship on your behalf.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 16h13V6H3zM16 10h4l1 3v3h-5"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg></div><h3>Logistics and expediting</h3><p>Freight booking, Incoterms and documents, plus our focal point in China who follows each order at the factory until it ships.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg></div><h3>Legal and tax assessment</h3><p>Before you trade, we check duties, taxes, licences and the regulatory requirements of each market.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Procurement department set-up</h3><p>Process mapping, supplier registration, contracts, cost spreadsheets and KPIs for companies building their own import team.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 16l20-7-3-2-7 3-6-3-2 1 5 4-4 2-2-1-1 1z"/><path d="M4 21h16"/></svg></div><h3>Trade fairs and business missions</h3><p>We travel with your team to international trade fairs and business missions, arrange supplier meetings and support you in negotiations on site.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2"/></svg></div><h3>Import and export cost analysis</h3><p>We calculate the full landed cost of each operation, including freight, insurance, duties, taxes and fees, so you know your margin before you order.</p></article>
+      <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg></div><h3>Interpreting</h3><p>We interpret for you in meetings, factory visits and negotiations with overseas suppliers and buyers.</p></article>
+    </div>
+    <div class="center-cta"><a class="btn btn-navy" href="#contact">Contact us</a></div>
+  </div>
+</section>
+
+<section id="routes" class="routes">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow">Worldwide</span><h2>From the source to your door</h2></div>
+      <p class="lead">We are not tied to one route. Tell us where the goods are made and where they need to go, and we manage everything in between.</p>
+    </div>
+    <div class="map">
+      <div class="lane">
+        <h3>Importing</h3>
+        <span class="to">Bring goods in from any country</span>
+        <div class="origin"><div class="code">01</div><div><b>Supplier search</b><span>We find and check manufacturers in the country that offers the best price and quality for your product.</span></div></div>
+        <div class="origin"><div class="code">02</div><div><b>Follow-up at the factory</b><span>Our team on the ground tracks production, checks quality and keeps the order on schedule.</span></div></div>
+        <div class="origin"><div class="code">03</div><div><b>Clearance and delivery</b><span>Duties, documents and customs in the destination country, through to your warehouse.</span></div></div>
+      </div>
+      <div class="lane br">
+        <h3>Exporting</h3>
+        <span class="to">Send your products to new markets</span>
+        <div class="origin"><div class="code">01</div><div><b>Finding buyers</b><span>We research target markets and connect you with distributors and importers.</span></div></div>
+        <div class="origin"><div class="code">02</div><div><b>Export documents</b><span>Commercial invoices, certificates of origin and the paperwork each market asks for.</span></div></div>
+        <div class="origin"><div class="code">03</div><div><b>Freight and shipping</b><span>Sea and air freight booked under the right Incoterms, with tracking until arrival.</span></div></div>
+      </div>
+    </div>
+    <div class="extras">
+      <div class="ex"><b>Market research</b><span>We study demand, prices and competitors before you enter a market or choose a supplier.</span></div>
+      <div class="ex"><b>Product and supplier development</b><span>We help suppliers adapt products to your specifications and build long-term supply partners.</span></div>
+      <div class="ex"><b>Negotiation</b><span>We negotiate price, quality, lead times and payment terms on your behalf.</span></div>
+      <div class="ex"><b>Expediting</b><span>We follow each order with the supplier and the forwarder, chasing deadlines until delivery.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow">Products</span><h2>What we trade</h2></div>
+      <p class="lead">These are some of the goods we trade regularly. If your product is not listed, ask us anyway.</p>
+    </div>
+    <div class="prod-wrap">
+      <article class="cat wide">
+        <div class="img"><div class="art"><svg viewBox="0 0 300 420" role="img" aria-label="Hinges, drawer slides, gas pistons, castor wheels, handles and levelling feet"><g transform="translate(0 0)"><g class="ln"><circle cx="38" cy="55" r="20"/><circle cx="38" cy="55" r="11"/><path d="M58 49h37M58 61h37"/><rect x="95" y="35" width="30" height="40" rx="3"/><circle cx="110" cy="45" r="3"/><circle cx="110" cy="65" r="3"/></g><text x="75" y="122" text-anchor="middle">Concealed hinges</text></g><g transform="translate(150 0)"><g class="ln"><rect x="10" y="40" width="105" height="20" rx="3"/><rect x="40" y="45" width="100" height="10" rx="2"/><circle cx="20" cy="50" r="2.5"/><circle cx="29" cy="50" r="2.5"/><circle cx="62" cy="50" r="2"/><circle cx="72" cy="50" r="2"/><circle cx="82" cy="50" r="2"/></g><text x="75" y="122" text-anchor="middle">Drawer slides</text></g><g transform="translate(0 140)"><g class="ln"><circle cx="16" cy="55" r="7"/><rect x="23" y="44" width="62" height="22" rx="5"/><path d="M85 55h40"/><rect x="85" y="52" width="40" height="6" rx="3"/><circle cx="132" cy="55" r="7"/></g><text x="75" y="122" text-anchor="middle">Gas pistons</text></g><g transform="translate(150 140)"><g class="ln"><rect x="45" y="18" width="60" height="9" rx="2"/><rect x="68" y="27" width="14" height="8"/><path d="M58 35h34M58 35v30M92 35v30"/><circle cx="75" cy="70" r="22"/><circle cx="75" cy="70" r="6"/></g><text x="75" y="122" text-anchor="middle">Castor wheels</text></g><g transform="translate(0 280)"><g class="ln"><rect x="15" y="38" width="90" height="12" rx="6"/><path d="M30 50v18M90 50v18M24 68h12M84 68h12"/><circle cx="128" cy="44" r="12"/><path d="M128 56v12M122 68h12"/></g><text x="75" y="122" text-anchor="middle">Handles and knobs</text></g><g transform="translate(150 280)"><g class="ln"><path d="M75 14v46"/><path d="M69 22l12 -3"/><path d="M69 28l12 -3"/><path d="M69 34l12 -3"/><path d="M69 40l12 -3"/><path d="M69 46l12 -3"/><path d="M69 52l12 -3"/><path d="M69 58l12 -3"/><polygon points="62,60 88,60 93,67 88,74 62,74 57,67"/><rect x="45" y="80" width="60" height="12" rx="6"/></g><text x="75" y="122" text-anchor="middle">Levelling feet</text></g></svg></div></div>
+        <div class="body">
+          <h3>Furniture industry supplies</h3>
+          <p class="sub">For furniture manufacturers, joiners and cabinet makers</p>
+          <div class="fgroups"><div><span class="fg">Hinges and movement</span><ul class="chips"><li>Concealed hinges</li><li>Soft-close hinges</li><li>Telescopic drawer slides</li><li>Soft-close drawer systems</li><li>Gas pistons</li></ul></div><div><span class="fg">Handles and locks</span><ul class="chips"><li>Handles and knobs</li><li>Digital and smart locks</li><li>Wardrobe rails</li></ul></div><div><span class="fg">Legs, castors and supports</span><ul class="chips"><li>Castor wheels</li><li>Levelling feet</li><li>Furniture legs</li><li>Shelf supports</li><li>Glides</li></ul></div><div><span class="fg">Profiles, lighting and edging</span><ul class="chips"><li>Aluminium profiles</li><li>LED strips</li><li>Edge banding</li></ul></div><div><span class="fg">Fixings</span><ul class="chips"><li>Cabinet connectors</li><li>Screws</li><li>Nails</li></ul></div></div>
+        </div>
+      </article>
+      <article class="cat">
+        <div class="img"><div class="art"><svg viewBox="0 0 400 230" aria-hidden="true"><g class="ln"><path d="M40 190h320"/><path d="M70 190V70h90v120M70 100h90M70 130h90M70 160h90M100 70v120M130 70v120"/><path d="M200 190V110l30-24 30 24v80"/><rect x="220" y="140" width="20" height="50"/><path d="M290 190V60M290 60h70M350 60v30M342 90h16v16h-16z"/><path d="M290 80l20-20M300 190l-10-40 10-40"/><circle cx="185" cy="58" r="3"/></g></svg></div></div>
+        <div class="body">
+          <h3>Construction materials</h3>
+          <p class="sub">For builders, developers and building suppliers</p>
+          <ul class="chips"><li>Cement</li><li>Screws</li><li>Nails</li><li>Used shipping containers</li></ul>
+        </div>
+      </article>
+      <article class="cat">
+        <div class="img"><div class="art"><svg viewBox="0 0 400 230" aria-hidden="true"><g class="ln"><circle cx="110" cy="115" r="62"/><circle cx="110" cy="115" r="16"/><path d="M110 53v14M110 163v14M48 115h14M158 115h14M66 71l10 10M144 149l10 10M66 159l10-10M144 81l10-10"/><path d="M222 90l20-26h36l20 26-38 46z"/><path d="M222 90h76M260 64l-10 26 10 46 10-46z"/><rect x="250" y="150" width="96" height="44" rx="3" transform="rotate(-8 298 172)"/><path d="M262 166h4M280 162h4M298 170h4M318 160h4M272 180h4M308 178h4"/></g></svg></div></div>
+        <div class="body">
+          <h3>Abrasives and grinding</h3>
+          <p class="sub">For stone, metal and timber workshops and industry</p>
+          <ul class="chips"><li>Diamond powder</li><li>Grinding wheels</li><li>Abrasives</li><li>Sandpaper</li></ul>
+        </div>
+      </article>
+      <article class="cat">
+        <div class="img"><div class="art"><svg viewBox="0 0 400 230" aria-hidden="true"><g class="ln"><path d="M60 100h70a24 24 0 0 1 24 24v16"/><path d="M60 86v28M150 140h8"/><rect x="88" y="66" width="30" height="20" rx="4"/><path d="M103 66V52M88 52h30"/><path d="M154 160c-6 10-6 16 0 18 6-2 6-8 0-18z"/><rect x="230" y="50" width="56" height="130" rx="10"/><path d="M230 78h56M230 152h56M244 92v46M258 92v46M272 92v46"/><path d="M258 180v18M258 32v18"/><path d="M330 120c-14 22-14 34 0 38 14-4 14-16 0-38z"/></g></svg></div></div>
+        <div class="body">
+          <h3>Taps and filters</h3>
+          <p class="sub">For plumbing suppliers, builders and retailers</p>
+          <ul class="chips"><li>Taps and faucets</li><li>Water filters</li><li>Filter cartridges</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="other">
+      <div><h3>Need a different material?</h3><p>Send us a description or a photo and we will find a supplier.</p></div>
+      <a class="btn btn-gold" href="#contact">Contact us</a>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" style="color:var(--gold)">How it works</span><h2>Four steps to your shipment</h2></div>
+      <p class="lead">You deal with one team the whole way, from the first quote to delivery.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Tell us what you need</h3><p>Product, specifications, quantity and where it should arrive.</p></div>
+      <div class="step"><h3>We find and qualify suppliers</h3><p>You receive options with prices, lead times and an estimated landed cost.</p></div>
+      <div class="step"><h3>We negotiate and order</h3><p>Samples, contracts and checks at the factory by our team on the ground before anything ships.</p></div>
+      <div class="step"><h3>We ship and clear customs</h3><p>Freight, documents and clearance handled, with updates along the way.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-intro">
+      <div>
+        <span class="eyebrow">About us</span>
+        <h2>A global team with offices in Australia, Brazil and China</h2>
+      </div>
+      <div>
+        <p>RK Global Sourcing connects buyers with manufacturers worldwide. The business grew out of the consulting work Renata has carried out for Brazilian companies such as Heineken, ControlTech and Franzoi Ferramentas. Today we have offices in Australia, Brazil and China.</p>
+        <p>Our team in China expedites every operation there, visiting suppliers, checking production and keeping shipments on schedule.</p>
+      </div>
+    </div>
+
+    <div class="mv">
+      <span class="eyebrow">Who we are</span>
+      <h2>Mission, vision and values</h2>
+      <div class="mv-grid">
+        <div class="mv-card"><h3>Mission</h3><p>To turn international trade into reliable supply for our clients, wherever their goods are made.</p></div>
+        <div class="mv-card"><h3>Vision</h3><p>To be the sourcing partner that clients, suppliers and our own people trust first, recognised worldwide for integrity, care and results.</p></div>
+      </div>
+      <div class="vals">
+        <div class="val"><b>Respect</b><p>We treat clients, suppliers and colleagues fairly, whatever their culture, size or market.</p></div>
+        <div class="val"><b>Confidentiality</b><p>Your prices, suppliers and business plans stay between us. Discretion is part of every deal.</p></div>
+        <div class="val"><b>Continuous improvement</b><p>We learn from every shipment and keep refining how we work, so our clients and our team grow with us.</p></div>
+      </div>
+    </div>
+
+    <div class="team-intro">
+      <span class="eyebrow">Our team</span>
+      <h2>Meet our leaders</h2>
+      <p>Our team is made up of professionals who know the details of the markets we serve. Their experience and analytical skills let them look past conventional solutions to find what works for each client.</p>
+      <p>Our executives are leaders in their fields and live RK Global Sourcing's values every day. They are committed to building solutions for our clients and to looking after our people. Two focal points lead the team and take personal care of your needs, from the first quote to the final delivery.</p>
+    </div>
+
+    <div class="team">
+      <article class="person">
+        <div class="who"><img class="avatar photo" src="assets/renata.jpg?v=4" alt="Dr Renata Klafke"><div><h3>Dr Renata Klafke</h3><span class="role">Commercial Manager</span></div></div>
+        <p>Renata leads business development and client relationships at RK Global Sourcing. She runs market research for new products and markets, prepares commercial proposals and pricing, negotiates contract terms with clients, and stays close to each customer after the sale. Before founding the company she spent more than 15 years in import, logistics and purchasing roles at multinationals including Springer Carrier, Cranston Logistics, Syr Armaturen (Germany) and Votorantim Cimentos, and later advised Brazilian firms on international trade.</p>
+        <p>She is also a Lecturer in Management at CQUniversity, where she works with the Centre for Regional Economies and Supply Chains on food supply chain and blockchain projects.</p>
+        <ul>
+          <li>Doctorate in Management and Master's in Production Engineering, Federal University of Paraná</li>
+          <li>Specialist in Business Logistics, FAE Business School; Business Management with International Trade, Unisinos</li>
+        </ul>
+        <a class="li" href="https://www.linkedin.com/in/renata-klafke-5a4730b" target="_blank" rel="noopener">View LinkedIn profile</a>
+      </article>
+      <article class="person">
+        <div class="who"><img class="avatar photo" src="assets/bethania.jpg?v=2" alt="Bethania Blum"><div><h3>Bethania Blum</h3><span class="role">Operations Manager</span></div></div>
+        <p>Bethania runs the day-to-day operation of every import and export: quotations, purchase orders, supplier follow-up, export documents and customs clearance through to delivery.</p>
+        <p>Every year Bethania travels to China for the international trade fairs, where she meets suppliers and aligns operations with our team there. Colleagues know her for her persistence in securing better prices and supply terms, and for a detailed command of import and export procedures.</p>
+        <ul>
+          <li>Import and export operations, from purchase order to delivery</li>
+          <li>Purchasing, quotations and supplier negotiation</li>
+          <li>Studied at Fundação Getulio Vargas (FGV)</li>
+          <li>Annual trade fair visits and supplier meetings in China</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Tell us what you need to import</h2>
+      <p class="lead" style="margin:16px 0 18px">We reply within two business days.</p>
+      <div class="office"><b>Australia</b><span class="ct" data-k="au" data-nosnippet></span></div>
+      <div class="office"><b>Brazil</b><span class="ct" data-k="br" data-nosnippet></span></div>
+      <div class="office"><b>China</b><span>Office, operations team and supplier follow-up</span></div>
+      <div class="office"><b>Email</b><span class="ct" data-k="email" data-nosnippet></span></div>
+      <div class="office" style="border:0"><b>WhatsApp</b><span class="ct" data-k="waau" data-nosnippet></span></div>
+    </div>
+    <form id="quote" novalidate>
+      <div class="row">
+        <div><label for="n">Name</label><input id="n" name="name" required autocomplete="name"></div>
+        <div><label for="c">Company</label><input id="c" name="company" autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="o">Goods coming from</label><input id="o" name="origin" placeholder="Country or 'not sure'"></div>
+        <div><label for="d">Deliver to</label><input id="d" name="dest" placeholder="Country and city"></div>
+      </div>
+      <label for="m">What do you need?</label>
+      <textarea id="m" name="message" required placeholder="Product, quantity, specifications and delivery city"></textarea>
+      <button class="btn btn-navy" type="submit">Send enquiry</button>
+      <p class="note" id="fnote" aria-live="polite">Sending opens your email app with the message ready to go.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><div class="brand"><img src="assets/mark.png" alt=""><span class="wordmark">RK <em>Global Sourcing</em></span></div><p>Worldwide sourcing, import and export management.</p></div>
+      <div><h4>Pages</h4><ul><li><a href="#services">Services</a></li><li><a href="#routes">Worldwide</a></li><li><a href="#products">Products</a></li><li><a href="#about">About us</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li><span class="ct" data-k="fau" data-nosnippet></span></li><li><span class="ct" data-k="fbr" data-nosnippet></span></li><li><span class="ct" data-k="email" data-nosnippet></span></li><li><a href="https://www.linkedin.com/in/renata-klafke-5a4730b" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="base"><span>© <span id="y">2026</span> RK Global Sourcing. All rights reserved.</span><span>Australia · Brazil · China</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="#contact" data-wa target="_blank" rel="noopener nofollow" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+var D=(function(){function d(x){return atob(x).split('').reverse().join('')}return{email:d('bW9jLmxpYW1nQHljbmF0bHVzbm9jLmVrZmFsay5hdGFuZXI='),au:d('OTQzMzEyNzk0MTY='),br:d('MjIwNDQyODkyNDU1')}})();
+function fmtAU(n){return '+61 '+n.slice(2,5)+' '+n.slice(5,8)+' '+n.slice(8)}
+function fmtBR(n){return '+55 '+n.slice(2,4)+' '+n.slice(4,8)+'-'+n.slice(8)}
+function mk(href,txt,ext){var a=document.createElement('a');a.href=href;a.textContent=txt;a.rel='nofollow noopener';if(ext)a.target='_blank';return a}
+document.querySelectorAll('.ct').forEach(function(el){var k=el.getAttribute('data-k'),a;
+ if(k==='email')a=mk('mailto:'+D.email,D.email);
+ else if(k==='au')a=mk('tel:+'+D.au,fmtAU(D.au));
+ else if(k==='br')a=mk('tel:+'+D.br,fmtBR(D.br));
+ else if(k==='fau')a=mk('https://wa.me/'+D.au,fmtAU(D.au)+' (WhatsApp Australia)',1);
+ else if(k==='fbr')a=mk('https://wa.me/'+D.br,fmtBR(D.br)+' (WhatsApp Brazil)',1);
+ else if(k==='waau')a=mk('https://wa.me/'+D.au,''+fmtAU(D.au)+' (WhatsApp)',1);
+ if(a)el.appendChild(a)});
+document.querySelector('[data-wa]').href='https://wa.me/'+D.au;
+document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open')})});
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var n=document.getElementById('fnote');if(!f.name.value||!f.email.value||!f.message.value){n.textContent='Please fill in your name, email and what you need.';return;}n.textContent='Your email app should open now. If it does not, use the email address listed on this page.';
+  var body='Name: '+f.name.value+'\nCompany: '+f.company.value+'\nEmail: '+f.email.value+'\nPhone: '+f.phone.value+'\nFrom: '+f.origin.value+'\nTo: '+f.dest.value+'\n\n'+f.message.value;
+  window.location.href='mailto:'+D.email+'?subject='+encodeURIComponent('Enquiry from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
